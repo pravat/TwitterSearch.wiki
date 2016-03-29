@@ -6,7 +6,7 @@ Installation
 2. git submodule update --init
 
 
-Intrest on:
+Interest on:
 * UIStackView
 * UILayoutConstraint
 * CABasicAnimation, UIView Animation, Animation using constraint
